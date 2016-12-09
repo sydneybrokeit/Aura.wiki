@@ -33,3 +33,21 @@ This is the main page, and is the only part of the tag creation process that the
 ~~~~
 
 In the example above, itema.json refers to the template used for Item A.  Item A is the name that will appear in the dropdown box.
+
+####results
+The *index.php* file in the results directory is the start-point for lookup of a tag.  Users can click recently entered tags or scan a tag.
+
+#####data
+the *data* directory contains all tags in the form of JSON files.  Filenames are randomly generated 15-digit strings.
+
+#####result
+The *result* directory is the user end-point for displaying a tag's data.  *index.php* generates the final display product based on the JSON tag files.
+
+####scripts
+*scripts* contains custom scripts outside PHP, including javascript.
+
+####templates
+*templates* contains all the template files used by Aura.  As distributed, the templates are a git submodule.
+
+All templates are written in JSON.  For further assistance, read the templating guide on the Aura wiki.
+
