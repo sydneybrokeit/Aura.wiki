@@ -88,3 +88,21 @@ To create reason text, insert a set of *reason* fields after the *options* array
 ~~~~
 
 In this example, if either *First Option* or *Third Option* are selected by the user, a text box will appear so that the user is able to elaborate on the option.
+
+##Advanced Templating
+###Tooltips
+Aura supports displaying hovering tooltips for each field.
+
+To create tooltips, add the following before the definition of the fields:
+
+~~~~
+"tooltips": {
+  "Field_A": "This is Field A.  Describe Field A.",
+  "Field_B": "This is Field B.  What is it for?",
+  "Field_D": "This is Field D.  You only have to define tooltips if you want it for that particular field."
+}
+~~~~
+
+Please note that spaces in the tooltip field names must be replaced with underscores (ex. "Field A" becomes "Field_A").
+
+In the above example, Fields A, B, and D will have tooltips appear when the user hovers over them, with each tooltip displaying the text specified for that field.
