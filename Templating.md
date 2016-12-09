@@ -80,10 +80,10 @@ To create reason text, insert a set of *reason* fields after the *options* array
     "Second Option",
     "Third Option"
   ],
-  "reason": {
+  "reason": [
     "First Option",
     "Third Option"
-  }
+  ]
 }
 ~~~~
 
