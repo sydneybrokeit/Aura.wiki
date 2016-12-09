@@ -51,4 +51,40 @@ Checkbox fields are selection fields suitable for a binary response to one or mo
 ####Radio fields
 Radio fields are selection fields that only allow one selection to be active at a time.  These are suitable for an array of options where only one can be chosen (ex., Tested, Untestable, For Parts)
 
+#####Using Radio Fields
+Radio fields are the most complex item in Aura, using nested JSON.
 
+~~~~
+"radio name": {
+  "type": "radio",
+  "options": [
+    "First Option",
+    "Second Option",
+    "Third Option"
+  ]
+}
+~~~~
+
+*radio name*, in the example above, will be the name that appears in the grouping of the options.  Options for the radio buttons appear in the array described in *options*.
+
+######Reason Text
+Radio fields support "reason" text boxes, suitable for explanation of certain conditions of an item or specifying version numbers when choosing among multiple OS options.
+
+To create reason text, insert a set of *reason* fields after the *options* array, as in the following example.
+
+~~~~
+"radio name": {
+  "type": "radio",
+  "options": [
+    "First Option",
+    "Second Option",
+    "Third Option"
+  ],
+  "reason": {
+    "First Option",
+    "Third Option"
+  }
+}
+~~~~
+
+In this example, if either *First Option* or *Third Option* are selected by the user, a text box will appear so that the user is able to elaborate on the option.
