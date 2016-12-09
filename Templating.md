@@ -28,4 +28,27 @@ The most basic templates require both *meta* and *fields* sets.
     "Date": "date",
   }
 }
+~~~~
+
+###Supported Fields
+Aura supports text, number, textarea, date, checkbox, and radio fields.
+
+####Text Fields
+Text fields are single-line text boxes, suitable for manufacturer or serial number inputs.
+
+####Number Fields
+Number fields are single-line text boxes that will only accept a numeric value, suitable for number of a type of port or number of power supplies.
+
+####Textarea Fields
+Textarea fields are multi-line text boxes, suitable for explanations or product notes.
+
+####Date Fields
+Date fields are single-line fields for storing the testing date of an item.  The date field within the master template is automatically populated.
+
+####Checkbox Fields
+Checkbox fields are selection fields suitable for a binary response to one or more questions (ex., "Does the unit have Power over Ethernet" and "Does the unit have Gigabit Ethernet")
+
+####Radio fields
+Radio fields are selection fields that only allow one selection to be active at a time.  These are suitable for an array of options where only one can be chosen (ex., Tested, Untestable, For Parts)
+
 
