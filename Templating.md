@@ -1,0 +1,1 @@
+Templating in Aura is done using JSON files.
