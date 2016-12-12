@@ -106,3 +106,16 @@ To create tooltips, add the following before the definition of the fields:
 Please note that spaces in the tooltip field names must be replaced with underscores (ex. "Field A" becomes "Field_A").
 
 In the above example, Fields A, B, and D will have tooltips appear when the user hovers over them, with each tooltip displaying the text specified for that field.
+
+###Inheritance
+Some items are simply slight variations or additions on an existing type (e.g., a certain vendor of network switch may simply require an extra field over the standard switch template for firmware versioning).
+
+Aura supports this using inheritance.  When using inheritance, the template from which an item inherits will display all fields in addition to the fields specified.  Inheritance in Aura is currently "all or nothing", meaning that there is no way to replace a field from an inherited template.
+
+To use inheritance in a template, insert the follow key-value pair into the *meta* section of a template:
+
+~~~~
+"inherit": "superitem.json"
+~~~~
+
+In this instance, *superitem.json* is the template you wish to inherit from.  All fields in *superitem.json* will be displayed in any template containing the above line in *meta*.
